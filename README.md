@@ -53,3 +53,7 @@ Use `--fps` to slow down or speed up playback.
 - `README.md` – this document.
 
 Enjoy the neon pixels!
+
+## License
+
+The original software and documentation by Alfaxad Eyembe are licensed under [MIT + No Claude (MITNC-1.0)](LICENSE). Third-party materials are governed by their respective license terms.
